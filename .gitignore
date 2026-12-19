@@ -1,0 +1,20 @@
+# данные (не грузим в Git)
+zen_dataset/
+*.gz
+*.parquet
+
+# материалы задания / чужие таблицы (не публиковать)
+*.docx
+*.xlsx
+
+# конспекты лекций / история jupyter
+*.pdf
+.history/
+
+# инструменты и кэши
+.nessy/
+.safeliner/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/

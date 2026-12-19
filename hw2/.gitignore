@@ -1,0 +1,35 @@
+# ---- данные (никогда не коммитить) ----
+zen_dataset/
+data/
+*.gz
+*.parquet
+
+# ---- кэш распарсенных данных и результаты ----
+models/.cache/
+.cache/
+results/
+
+# ---- окружение ----
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- ноутбуки и Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# ---- тяжёлые артефакты моделей ----
+*.pkl
+*.joblib
+*.cbm
+*.onnx
+*.pt
+*.h5
+
+# ---- ОС / редакторы ----
+.DS_Store
+.idea/
+.vscode/
